@@ -1,0 +1,15 @@
+pandas
+numpy
+psycopg2-binary
+sqlalchemy
+scikit-learn
+lightgbm
+shap
+mlflow
+fastapi
+uvicorn
+pydantic
+streamlit
+scipy
+pytest
+locust
